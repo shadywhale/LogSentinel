@@ -1,0 +1,80 @@
+Nov 5 10:00:01 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:02 host-database 10.10.10.5 kernel: [  1.2345] allowed connection from 192.168.1.10
+Nov 5 10:00:03 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:04 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:05 host-database 10.10.10.5 kernel: [  1.2346] allowed connection from 192.168.1.10
+Nov 5 10:00:06 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:07 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:08 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:09 host-database 10.10.10.5 kernel: [  1.2347] allowed connection from 192.168.1.10
+Nov 5 10:00:10 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:11 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:12 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:13 host-database 10.10.10.5 kernel: [  1.2348] allowed connection from 192.168.1.10
+Nov 5 10:00:14 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:15 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:16 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:17 host-database 10.10.10.5 kernel: [  1.2349] allowed connection from 192.168.1.10
+Nov 5 10:00:18 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:19 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:20 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:21 host-database 10.10.10.5 kernel: [  1.2350] allowed connection from 192.168.1.10
+Nov 5 10:00:22 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:23 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:24 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:25 host-database 10.10.10.5 kernel: [  1.2351] allowed connection from 192.168.1.10
+Nov 5 10:00:26 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:27 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:28 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:29 host-database 10.10.10.5 kernel: [  1.2352] allowed connection from 192.168.1.10
+Nov 5 10:00:30 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:31 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:32 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:33 host-database 10.10.10.5 kernel: [  1.2353] allowed connection from 192.168.1.10
+Nov 5 10:00:34 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:35 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:36 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:37 host-database 10.10.10.5 kernel: [  1.2354] allowed connection from 192.168.1.10
+Nov 5 10:00:38 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:39 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:40 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:41 host-database 10.10.10.5 kernel: [  1.2355] allowed connection from 192.168.1.10
+Nov 5 10:00:42 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:43 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:44 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:45 host-database 10.10.10.5 kernel: [  1.2356] allowed connection from 192.168.1.10
+Nov 5 10:00:46 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:47 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:48 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:49 host-database 10.10.10.5 kernel: [  1.2357] allowed connection from 192.168.1.10
+Nov 5 10:00:50 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:51 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:52 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:53 host-database 10.10.10.5 kernel: [  1.2358] allowed connection from 192.168.1.10
+Nov 5 10:00:54 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:55 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:00:56 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:00:57 host-database 10.10.10.5 kernel: [  1.2359] allowed connection from 192.168.1.10
+Nov 5 10:00:58 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:00:59 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:00 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:01:01 host-database 10.10.10.5 kernel: [  1.2360] allowed connection from 192.168.1.10
+Nov 5 10:01:02 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:01:03 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:04 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:01:05 host-database 10.10.10.5 kernel: [  1.2361] allowed connection from 192.168.1.10
+Nov 5 10:01:06 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:01:07 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:08 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:01:09 host-database 10.10.10.5 kernel: [  1.2362] allowed connection from 192.168.1.10
+Nov 5 10:01:10 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:01:11 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:12 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:01:13 host-database 10.10.10.5 kernel: [  1.2363] allowed connection from 192.168.1.10
+Nov 5 10:01:14 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:01:15 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:16 host-webserver 192.168.1.10 sshd: user bob connected successfully
+Nov 5 10:01:17 host-database 10.10.10.5 kernel: [  1.2364] allowed connection from 192.168.1.10
+Nov 5 10:01:18 host-firewall 172.16.0.2 system: DENY policy violation for source 203.0.113.45
+Nov 5 10:01:19 host-auth 198.51.100.23 login: Authentication FAIL for user alice from 10.1.1.1
+Nov 5 10:01:20 host-webserver 192.168.1.10 sshd: user bob connected successfully

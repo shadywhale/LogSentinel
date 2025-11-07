@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LogSentinel: SOC Log Triage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-900 min-h-screen p-4 sm:p-8 font-sans">
+  <div class="max-w-4xl mx-auto">
+    <header class="text-center mb-8">
+      <h1 class="text-4xl font-extrabold text-blue-400 mb-2">LogSentinel</h1>
+      <p class="text-gray-400 text-lg">Advanced SOC Log Triage Sandbox</p>
+    </header>
+
+    <div class="bg-gray-800 p-6 rounded-xl shadow-2xl mb-6 border border-gray-700">
+      <h2 class="text-xl font-semibold text-white mb-4">Configuration</h2>
+      <div class="flex flex-col sm:flex-row gap-4 items-end">
+        <div class="flex-grow w-full">
+          <label for="threshold" class="block text-sm font-medium text-gray-300 mb-1">Alert Threshold</label>
+          <input type="number" id="threshold" value="5" min="1" class="w-full p-3 bg-gray-700 border border-gray-600 rounded-lg text-white" />
+        </div>
+        <div class="flex-grow w-full">
+          <label for="logFormat" class="block text-sm font-medium text-gray-300 mb-1">Log Format</label>
+          <select id="logFormat" class="w-full p-3 bg-gray-700 border border-gray-600 rounded-lg text-white">
+            <option value="clf" selected>Common Log Format</option>
+            <option value="syslog">Syslog</option>
+            <option value="json">JSON</option>
+            <option value="custom">Custom Keywords</option>
+          </select>
+        </div>
+        <div class="flex-grow w-full">
+          <label for="logFile" class="block text-sm font-medium text-gray-300 mb-1">Upload Log File (.log or .txt)</label>
+          <input type="file" id="logFile" accept=".log,.txt" class="w-full p-2 bg-gray-700 border border-gray-600 rounded-lg text-white" />
+        </div>
+        <button id="runAnalysisBtn" class="w-full py-3 px-1 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg shadow-md">
+          Run Analysis
+        </button>
+      </div>
+      <p class="text-sm text-gray-300 mt-1">File content will replace the textarea below.</p>
+    </div>
+
+    <div class="bg-gray-800 p-6 rounded-xl shadow-2xl mb-6 border border-gray-700">
+      <h2 class="text-xl font-semibold text-white mb-3">Paste Log Data</h2>
+      <textarea id="logData" rows="12" class="w-full p-4 bg-gray-900 border border-gray-700 rounded-lg text-gray-200 font-mono resize-none"></textarea>
+      <p class="text-sm text-gray-300 mt-2">Format: [IP] [Action] [Details] [Status]</p>
+    </div>
+
+    <div class="bg-gray-800 p-6 rounded-xl shadow-2xl border border-gray-700">
+      <h2 class="text-xl font-semibold text-white mb-4 border-b border-gray-700 pb-2">Analysis Results</h2>
+      <div id="results" class="min-h-[100px]"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
