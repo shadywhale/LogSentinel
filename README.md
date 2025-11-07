@@ -87,4 +87,9 @@ LogSentinel Analysis Mobile View
 
 - [LogRecon](https://logrecon.netlify.app/) on Netlify
 
+- [LogRecon](https://github.com/shadywhale/LogRecon/) on Github 
+
 - [dfir-analyzer](https://dfir-analyzer.vercel.app/) on Vercel
+
+- [dfir-analyzer](https://github.com/shadywhale/dfir-analyzer) on Github
+
