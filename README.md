@@ -9,27 +9,27 @@ A fully responsive log analysis tool built for SOC analysts, DFIR workflows and 
   
 LogSentinel Static Laptop View
 
-![LogSentinel Static Laptop View](/LogSentinel/media/logsentinel-static-laptop-view.png)
+![LogSentinel Static Laptop View](/media/logsentinel-static-laptop-view.png)
 
 LogSentinel Search Laptop View
 
-![LogSentinel Search Laptop View](/LogSentinel/media/logsentinel-search-laptop-view.png)
+![LogSentinel Search Laptop View](/media/logsentinel-search-laptop-view.png)
 
 LogSentinel Analysis Laptop View
 
-![LogSentinel Analysis Laptop View](/LogSentinel/media/logsentinel-analysis-laptop-view.png)
+![LogSentinel Analysis Laptop View](/media/logsentinel-analysis-laptop-view.png)
 
 LogSentinel Status Laptop View
 
-![LogSentinel Status Laptop View](/LogSentinel/media/logsentinel-status-laptop-view.png)
+![LogSentinel Status Laptop View](/media/logsentinel-status-laptop-view.png)
 
 LogSentinel Search Mobile View
 
-![LogSentinel Search Mobile View](/LogSentinel/media/logsentinel-search-mobile-view.png)
+![LogSentinel Search Mobile View](/media/logsentinel-search-mobile-view.png)
 
 LogSentinel Analysis Mobile View
 
-![LogSentinel Analysis Mobile View](/LogSentinel/media/logsentinel-analysis-mobile-view.png)
+![LogSentinel Analysis Mobile View](/media/logsentinel-analysis-mobile-view.png)
 
 
 ## 🧰 Tech Stack
